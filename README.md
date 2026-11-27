@@ -8,7 +8,7 @@ I like Pmoon especially lobcorp, Feel free to int with me! Whisper me!! i dont b
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=axy5w50rrg44qmscakgbkierm&cover_image=true&theme=natemoo-re&show_offline=false&background_color=050505&interchange=false&profanity=false&hide_remaster=false&bar_color=12208c&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=axy5w50rrg44qmscakgbkierm&cover_image=true&theme=novatorem&show_offline=false&background_color=031f45&interchange=false&profanity=false&hide_remaster=false&bar_color=0c58bb&bar_color_cover=false">
   </a>
 </p>
 
