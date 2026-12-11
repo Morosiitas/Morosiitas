@@ -13,5 +13,5 @@ I like Pmoon especially lobcorp, Feel free to int with me! Whisper me!! i dont b
 </p>
 
 
-<p align="center"> <img src="https://file.garden/Zdo7L-gxzVCR--Zn/ay.png" width="600"></p>
+<p align="center"> <img src="https://file.garden/Zdo7L-gxzVCR--Zn/ay.png" width="500"></p>
 <p align="center"> <img src="https://i.imgur.com/rOJEa96.png" width="400"> <img src="https://file.garden/Zdo7L-gxzVCR--Zn/lobcorpity-ezgif.com-resize.gif"></p> </p>
